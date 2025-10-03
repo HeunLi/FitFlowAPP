@@ -1,0 +1,182 @@
+[
+  {
+    "id": "push_ups",
+    "name": "Push-ups",
+    "description": "A classic bodyweight exercise that targets the chest, shoulders, and triceps.",
+    "instructions": [
+      "Start in a plank position with hands shoulder-width apart",
+      "Lower your body until chest nearly touches the floor",
+      "Push back up to starting position",
+      "Keep your core tight throughout the movement"
+    ],
+    "primaryMuscles": ["chest", "shoulders", "triceps"],
+    "secondaryMuscles": ["abs"],
+    "type": "strength",
+    "equipment": ["none"],
+    "difficulty": "beginner",
+    "estimatedDuration": 60,
+    "caloriesPerMinute": 8.0
+  },
+  {
+    "id": "squats",
+    "name": "Squats",
+    "description": "A fundamental lower body exercise that targets the quadriceps, glutes, and hamstrings.",
+    "instructions": [
+      "Stand with feet shoulder-width apart",
+      "Lower your hips back and down as if sitting in a chair",
+      "Keep your knees behind your toes",
+      "Return to standing position by driving through your heels"
+    ],
+    "primaryMuscles": ["quadriceps", "glutes"],
+    "secondaryMuscles": ["hamstrings", "calves"],
+    "type": "strength",
+    "equipment": ["none"],
+    "difficulty": "beginner",
+    "estimatedDuration": 60,
+    "caloriesPerMinute": 6.0
+  },
+  {
+    "id": "jumping_jacks",
+    "name": "Jumping Jacks",
+    "description": "A cardiovascular exercise that works the whole body while improving coordination.",
+    "instructions": [
+      "Start standing with feet together and arms at your sides",
+      "Jump while spreading legs shoulder-width apart",
+      "Simultaneously raise arms overhead",
+      "Jump back to starting position"
+    ],
+    "primaryMuscles": ["cardio"],
+    "secondaryMuscles": ["shoulders", "calves"],
+    "type": "cardio",
+    "equipment": ["none"],
+    "difficulty": "beginner",
+    "estimatedDuration": 60,
+    "caloriesPerMinute": 10.0
+  },
+  {
+    "id": "plank",
+    "name": "Plank",
+    "description": "An isometric core exercise that builds strength and stability.",
+    "instructions": [
+      "Start in a push-up position",
+      "Lower to your forearms",
+      "Keep your body in a straight line",
+      "Hold the position while breathing normally"
+    ],
+    "primaryMuscles": ["abs"],
+    "secondaryMuscles": ["shoulders", "back"],
+    "type": "strength",
+    "equipment": ["none"],
+    "difficulty": "beginner",
+    "estimatedDuration": 30,
+    "caloriesPerMinute": 4.0
+  },
+  {
+    "id": "bench_press",
+    "name": "Bench Press",
+    "description": "A compound exercise targeting the chest, shoulders, and triceps using a barbell.",
+    "instructions": [
+      "Lie flat on bench with feet firmly planted",
+      "Grip barbell slightly wider than shoulder-width",
+      "Lower bar to chest with control",
+      "Press bar back up to starting position"
+    ],
+    "primaryMuscles": ["chest"],
+    "secondaryMuscles": ["shoulders", "triceps"],
+    "type": "strength",
+    "equipment": ["barbell", "bench"],
+    "difficulty": "intermediate",
+    "estimatedDuration": 120,
+    "caloriesPerMinute": 6.0
+  },
+  {
+    "id": "deadlifts",
+    "name": "Deadlifts",
+    "description": "A compound exercise that targets the entire posterior chain.",
+    "instructions": [
+      "Stand with feet hip-width apart, bar over mid-foot",
+      "Bend at hips and knees to grip the bar",
+      "Keep back straight, chest up",
+      "Drive through heels to stand up straight"
+    ],
+    "primaryMuscles": ["back", "glutes", "hamstrings"],
+    "secondaryMuscles": ["quadriceps", "abs"],
+    "type": "strength",
+    "equipment": ["barbell"],
+    "difficulty": "intermediate",
+    "estimatedDuration": 150,
+    "caloriesPerMinute": 8.0
+  },
+  {
+    "id": "pull_ups",
+    "name": "Pull-ups",
+    "description": "An upper body exercise that targets the back and biceps.",
+    "instructions": [
+      "Hang from pull-up bar with palms facing away",
+      "Pull your body up until chin clears the bar",
+      "Lower with control to full arm extension",
+      "Repeat the movement"
+    ],
+    "primaryMuscles": ["back", "biceps"],
+    "secondaryMuscles": ["shoulders"],
+    "type": "strength",
+    "equipment": ["pullUpBar"],
+    "difficulty": "intermediate",
+    "estimatedDuration": 90,
+    "caloriesPerMinute": 8.0
+  },
+  {
+    "id": "lunges",
+    "name": "Lunges",
+    "description": "A single-leg exercise that improves balance and targets the legs and glutes.",
+    "instructions": [
+      "Step forward with one leg",
+      "Lower hips until both knees are bent at 90 degrees",
+      "Keep front knee over ankle",
+      "Push back to starting position and repeat"
+    ],
+    "primaryMuscles": ["quadriceps", "glutes"],
+    "secondaryMuscles": ["hamstrings", "calves"],
+    "type": "strength",
+    "equipment": ["none"],
+    "difficulty": "beginner",
+    "estimatedDuration": 90,
+    "caloriesPerMinute": 6.0
+  },
+  {
+    "id": "mountain_climbers",
+    "name": "Mountain Climbers",
+    "description": "A high-intensity exercise combining cardio and core strengthening.",
+    "instructions": [
+      "Start in a plank position",
+      "Bring one knee toward chest",
+      "Quickly switch legs in a running motion",
+      "Keep hips level and core engaged"
+    ],
+    "primaryMuscles": ["cardio", "abs"],
+    "secondaryMuscles": ["shoulders"],
+    "type": "cardio",
+    "equipment": ["none"],
+    "difficulty": "intermediate",
+    "estimatedDuration": 60,
+    "caloriesPerMinute": 12.0
+  },
+  {
+    "id": "bicycle_crunches",
+    "name": "Bicycle Crunches",
+    "description": "A core exercise that targets the abs and obliques with a twisting motion.",
+    "instructions": [
+      "Lie on back with hands behind head",
+      "Bring knees to 90-degree angle",
+      "Touch right elbow to left knee while extending right leg",
+      "Switch sides in a pedaling motion"
+    ],
+    "primaryMuscles": ["abs", "obliques"],
+    "secondaryMuscles": [],
+    "type": "strength",
+    "equipment": ["none"],
+    "difficulty": "beginner",
+    "estimatedDuration": 60,
+    "caloriesPerMinute": 5.0
+  }
+]

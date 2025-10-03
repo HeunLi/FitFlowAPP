@@ -1,0 +1,340 @@
+[
+  {
+    "id": "wt001",
+    "name": "Beginner Full Body",
+    "description": "A simple full-body workout perfect for beginners to build strength and learn proper form.",
+    "type": "strength",
+    "exercises": [
+      {
+        "exerciseId": "ex001",
+        "sets": 3,
+        "reps": 10,
+        "weight": null,
+        "duration": null,
+        "restTime": 60,
+        "notes": null,
+        "order": 1
+      },
+      {
+        "exerciseId": "ex002",
+        "sets": 3,
+        "reps": 15,
+        "weight": null,
+        "duration": null,
+        "restTime": 60,
+        "notes": null,
+        "order": 2
+      },
+      {
+        "exerciseId": "ex009",
+        "sets": 3,
+        "reps": 10,
+        "weight": null,
+        "duration": null,
+        "restTime": 60,
+        "notes": "10 reps per leg",
+        "order": 3
+      },
+      {
+        "exerciseId": "ex004",
+        "sets": 3,
+        "reps": null,
+        "weight": null,
+        "duration": 30,
+        "restTime": 60,
+        "notes": null,
+        "order": 4
+      }
+    ],
+    "difficulty": "beginner",
+    "estimatedDuration": 30,
+    "targetMuscles": ["chest", "quadriceps", "abs"],
+    "requiredEquipment": ["none"],
+    "imageUrl": null,
+    "isCustom": false,
+    "userId": null,
+    "createdAt": 1727182800000,
+    "updatedAt": 1727182800000,
+    "usageCount": 0
+  },
+  {
+    "id": "wt002",
+    "name": "HIIT Cardio Blast",
+    "description": "High-intensity interval training to burn calories and improve cardiovascular fitness.",
+    "type": "hiit",
+    "exercises": [
+      {
+        "exerciseId": "ex010",
+        "sets": 4,
+        "reps": null,
+        "weight": null,
+        "duration": 30,
+        "restTime": 15,
+        "notes": null,
+        "order": 1
+      },
+      {
+        "exerciseId": "ex005",
+        "sets": 4,
+        "reps": null,
+        "weight": null,
+        "duration": 30,
+        "restTime": 15,
+        "notes": null,
+        "order": 2
+      },
+      {
+        "exerciseId": "ex008",
+        "sets": 4,
+        "reps": null,
+        "weight": null,
+        "duration": 30,
+        "restTime": 15,
+        "notes": null,
+        "order": 3
+      },
+      {
+        "exerciseId": "ex002",
+        "sets": 4,
+        "reps": null,
+        "weight": null,
+        "duration": 30,
+        "restTime": 60,
+        "notes": "Final rest before next round",
+        "order": 4
+      }
+    ],
+    "difficulty": "intermediate",
+    "estimatedDuration": 20,
+    "targetMuscles": ["fullBody"],
+    "requiredEquipment": ["none"],
+    "imageUrl": null,
+    "isCustom": false,
+    "userId": null,
+    "createdAt": 1727182800000,
+    "updatedAt": 1727182800000,
+    "usageCount": 0
+  },
+  {
+    "id": "wt003",
+    "name": "Upper Body Strength",
+    "description": "Build upper body strength with this focused workout targeting chest, back, and arms.",
+    "type": "strength",
+    "exercises": [
+      {
+        "exerciseId": "ex006",
+        "sets": 4,
+        "reps": 8,
+        "weight": 20.0,
+        "duration": null,
+        "restTime": 90,
+        "notes": "Adjust weight as needed",
+        "order": 1
+      },
+      {
+        "exerciseId": "ex003",
+        "sets": 3,
+        "reps": 6,
+        "weight": null,
+        "duration": null,
+        "restTime": 120,
+        "notes": "Use assistance if needed",
+        "order": 2
+      },
+      {
+        "exerciseId": "ex001",
+        "sets": 3,
+        "reps": 12,
+        "weight": null,
+        "duration": null,
+        "restTime": 60,
+        "notes": null,
+        "order": 3
+      },
+      {
+        "exerciseId": "ex004",
+        "sets": 3,
+        "reps": null,
+        "weight": null,
+        "duration": 45,
+        "restTime": 60,
+        "notes": "Hold for full duration",
+        "order": 4
+      }
+    ],
+    "difficulty": "intermediate",
+    "estimatedDuration": 45,
+    "targetMuscles": ["chest", "back", "shoulders", "triceps", "biceps"],
+    "requiredEquipment": ["dumbbells", "bench", "pullUpBar"],
+    "imageUrl": null,
+    "isCustom": false,
+    "userId": null,
+    "createdAt": 1727182800000,
+    "updatedAt": 1727182800000,
+    "usageCount": 0
+  },
+  {
+    "id": "wt004",
+    "name": "Lower Body Power",
+    "description": "Strengthen and tone your lower body with squats, lunges, and deadlifts.",
+    "type": "strength",
+    "exercises": [
+      {
+        "exerciseId": "ex002",
+        "sets": 4,
+        "reps": 12,
+        "weight": null,
+        "duration": null,
+        "restTime": 90,
+        "notes": "Focus on form",
+        "order": 1
+      },
+      {
+        "exerciseId": "ex007",
+        "sets": 4,
+        "reps": 6,
+        "weight": 60.0,
+        "duration": null,
+        "restTime": 120,
+        "notes": "Start light and progress gradually",
+        "order": 2
+      },
+      {
+        "exerciseId": "ex009",
+        "sets": 3,
+        "reps": 12,
+        "weight": null,
+        "duration": null,
+        "restTime": 60,
+        "notes": "12 reps per leg",
+        "order": 3
+      },
+      {
+        "exerciseId": "ex004",
+        "sets": 3,
+        "reps": null,
+        "weight": null,
+        "duration": 30,
+        "restTime": 60,
+        "notes": "Engage glutes and core",
+        "order": 4
+      }
+    ],
+    "difficulty": "intermediate",
+    "estimatedDuration": 50,
+    "targetMuscles": ["quadriceps", "hamstrings", "glutes", "back"],
+    "requiredEquipment": ["barbell"],
+    "imageUrl": null,
+    "isCustom": false,
+    "userId": null,
+    "createdAt": 1727182800000,
+    "updatedAt": 1727182800000,
+    "usageCount": 0
+  },
+  {
+    "id": "wt005",
+    "name": "Quick Core Blast",
+    "description": "A short but intense core workout to strengthen your abs and improve stability.",
+    "type": "strength",
+    "exercises": [
+      {
+        "exerciseId": "ex004",
+        "sets": 4,
+        "reps": null,
+        "weight": null,
+        "duration": 45,
+        "restTime": 30,
+        "notes": null,
+        "order": 1
+      },
+      {
+        "exerciseId": "ex008",
+        "sets": 4,
+        "reps": null,
+        "weight": null,
+        "duration": 30,
+        "restTime": 30,
+        "notes": null,
+        "order": 2
+      },
+      {
+        "exerciseId": "ex005",
+        "sets": 3,
+        "reps": 8,
+        "weight": null,
+        "duration": null,
+        "restTime": 45,
+        "notes": "Focus on controlled movement",
+        "order": 3
+      }
+    ],
+    "difficulty": "beginner",
+    "estimatedDuration": 15,
+    "targetMuscles": ["abs", "obliques"],
+    "requiredEquipment": ["none"],
+    "imageUrl": null,
+    "isCustom": false,
+    "userId": null,
+    "createdAt": 1727182800000,
+    "updatedAt": 1727182800000,
+    "usageCount": 0
+  },
+  {
+    "id": "wt006",
+    "name": "Advanced Compound",
+    "description": "A challenging workout featuring compound movements for experienced lifters.",
+    "type": "strength",
+    "exercises": [
+      {
+        "exerciseId": "ex007",
+        "sets": 5,
+        "reps": 5,
+        "weight": 80.0,
+        "duration": null,
+        "restTime": 180,
+        "notes": "Heavy weight, perfect form",
+        "order": 1
+      },
+      {
+        "exerciseId": "ex003",
+        "sets": 4,
+        "reps": 8,
+        "weight": null,
+        "duration": null,
+        "restTime": 120,
+        "notes": "Add weight if possible",
+        "order": 2
+      },
+      {
+        "exerciseId": "ex006",
+        "sets": 4,
+        "reps": 10,
+        "weight": 35.0,
+        "duration": null,
+        "restTime": 90,
+        "notes": null,
+        "order": 3
+      },
+      {
+        "exerciseId": "ex005",
+        "sets": 3,
+        "reps": 10,
+        "weight": null,
+        "duration": null,
+        "restTime": 60,
+        "notes": "Finisher exercise",
+        "order": 4
+      }
+    ],
+    "difficulty": "advanced",
+    "estimatedDuration": 60,
+    "targetMuscles": ["fullBody"],
+    "requiredEquipment": ["barbell", "dumbbells", "bench", "pullUpBar"],
+    "imageUrl": null,
+    "isCustom": false,
+    "userId": null,
+    "createdAt": 1727182800000,
+    "updatedAt": 1727182800000,
+    "usageCount": 0
+  }
+]

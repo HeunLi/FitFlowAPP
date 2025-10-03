@@ -1,0 +1,214 @@
+[
+  {
+    "id": "beginner_full_body",
+    "name": "Beginner Full Body",
+    "description": "A complete workout for beginners targeting all major muscle groups with bodyweight exercises.",
+    "type": "strength",
+    "exercises": [
+      {
+        "exerciseId": "push_ups",
+        "sets": 3,
+        "reps": 8,
+        "restTime": 60,
+        "order": 1
+      },
+      {
+        "exerciseId": "squats",
+        "sets": 3,
+        "reps": 12,
+        "restTime": 60,
+        "order": 2
+      },
+      {
+        "exerciseId": "plank",
+        "sets": 3,
+        "duration": 30,
+        "restTime": 60,
+        "order": 3
+      },
+      {
+        "exerciseId": "lunges",
+        "sets": 3,
+        "reps": 10,
+        "restTime": 60,
+        "order": 4
+      }
+    ],
+    "difficulty": "beginner",
+    "estimatedDuration": 25,
+    "targetMuscles": ["fullBody"],
+    "requiredEquipment": ["none"]
+  },
+  {
+    "id": "upper_body_strength",
+    "name": "Upper Body Strength",
+    "description": "Focus on building strength in chest, back, shoulders, and arms.",
+    "type": "strength",
+    "exercises": [
+      {
+        "exerciseId": "bench_press",
+        "sets": 4,
+        "reps": 8,
+        "restTime": 120,
+        "order": 1
+      },
+      {
+        "exerciseId": "pull_ups",
+        "sets": 3,
+        "reps": 6,
+        "restTime": 90,
+        "order": 2
+      },
+      {
+        "exerciseId": "push_ups",
+        "sets": 3,
+        "reps": 15,
+        "restTime": 60,
+        "order": 3
+      }
+    ],
+    "difficulty": "intermediate",
+    "estimatedDuration": 45,
+    "targetMuscles": ["chest", "back", "shoulders", "biceps", "triceps"],
+    "requiredEquipment": ["barbell", "bench", "pullUpBar"]
+  },
+  {
+    "id": "cardio_hiit",
+    "name": "HIIT Cardio Blast",
+    "description": "High-intensity interval training to boost cardiovascular fitness and burn calories.",
+    "type": "hiit",
+    "exercises": [
+      {
+        "exerciseId": "jumping_jacks",
+        "sets": 4,
+        "duration": 45,
+        "restTime": 15,
+        "order": 1
+      },
+      {
+        "exerciseId": "mountain_climbers",
+        "sets": 4,
+        "duration": 30,
+        "restTime": 30,
+        "order": 2
+      },
+      {
+        "exerciseId": "squats",
+        "sets": 4,
+        "reps": 20,
+        "restTime": 20,
+        "order": 3
+      }
+    ],
+    "difficulty": "intermediate",
+    "estimatedDuration": 20,
+    "targetMuscles": ["cardio", "fullBody"],
+    "requiredEquipment": ["none"]
+  },
+  {
+    "id": "core_crusher",
+    "name": "Core Crusher",
+    "description": "Strengthen your core with targeted abdominal and oblique exercises.",
+    "type": "strength",
+    "exercises": [
+      {
+        "exerciseId": "plank",
+        "sets": 3,
+        "duration": 60,
+        "restTime": 45,
+        "order": 1
+      },
+      {
+        "exerciseId": "bicycle_crunches",
+        "sets": 3,
+        "reps": 20,
+        "restTime": 45,
+        "order": 2
+      },
+      {
+        "exerciseId": "mountain_climbers",
+        "sets": 3,
+        "duration": 30,
+        "restTime": 60,
+        "order": 3
+      }
+    ],
+    "difficulty": "beginner",
+    "estimatedDuration": 15,
+    "targetMuscles": ["abs", "obliques"],
+    "requiredEquipment": ["none"]
+  },
+  {
+    "id": "leg_day_power",
+    "name": "Leg Day Power",
+    "description": "Build powerful legs and glutes with compound movements.",
+    "type": "strength",
+    "exercises": [
+      {
+        "exerciseId": "deadlifts",
+        "sets": 4,
+        "reps": 6,
+        "restTime": 180,
+        "order": 1
+      },
+      {
+        "exerciseId": "squats",
+        "sets": 4,
+        "reps": 10,
+        "restTime": 120,
+        "order": 2
+      },
+      {
+        "exerciseId": "lunges",
+        "sets": 3,
+        "reps": 12,
+        "restTime": 90,
+        "order": 3
+      }
+    ],
+    "difficulty": "intermediate",
+    "estimatedDuration": 50,
+    "targetMuscles": ["quadriceps", "hamstrings", "glutes"],
+    "requiredEquipment": ["barbell"]
+  },
+  {
+    "id": "quick_morning",
+    "name": "Quick Morning Energizer",
+    "description": "A short, energizing workout to start your day right.",
+    "type": "mixed",
+    "exercises": [
+      {
+        "exerciseId": "jumping_jacks",
+        "sets": 2,
+        "duration": 30,
+        "restTime": 30,
+        "order": 1
+      },
+      {
+        "exerciseId": "push_ups",
+        "sets": 2,
+        "reps": 10,
+        "restTime": 30,
+        "order": 2
+      },
+      {
+        "exerciseId": "squats",
+        "sets": 2,
+        "reps": 15,
+        "restTime": 30,
+        "order": 3
+      },
+      {
+        "exerciseId": "plank",
+        "sets": 1,
+        "duration": 45,
+        "restTime": 0,
+        "order": 4
+      }
+    ],
+    "difficulty": "beginner",
+    "estimatedDuration": 10,
+    "targetMuscles": ["fullBody"],
+    "requiredEquipment": ["none"]
+  }
+]
